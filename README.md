@@ -44,10 +44,10 @@
 
 <div align="center">
 
-| ![Stats](https://github-readme-stats.vercel.app/api?username=devmodreza&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github) | ![Streak](https://streak-stats.demolab.com?user=devmodreza&theme=radical&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA) |
+| ![Stats](https://github-stats-extended.vercel.app/api?username=devmodreza&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github) | ![Streak](https://streak-stats.demolab.com?user=devmodreza&theme=radical&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA) |
 |---|---|
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devmodreza&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=devmodreza&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8)
 
 </div>
 
