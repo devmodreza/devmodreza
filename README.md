@@ -1,245 +1,112 @@
+<!-- ==================== HEADER ==================== -->
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="assets/banner.png" alt="Mohammadreza — devmodreza Cyberpunk Banner" width="100%" />
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Mohammad%20Reza&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20Open%20Source%20Enthusiast&descAlignY=55&descSize=16)
 
-<br />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B+I'm+Mohammad+Reza;Full+Stack+Developer+%7C+Problem+Solver;Passionate+about+Open+Source+%26+Clean+Code;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
 
-<!-- TYPING ANIMATION -->
-<a href="https://github.com/devmodreza">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Mohammadreza+(devmodreza);Beginner+Developer+%E2%80%A2+Learning+Every+Day;Goal%3A+Game+Dev+%E2%80%A2+Open+to+Exploring+More;Writing+in+English+%26+Persian" alt="Typing SVG" />
-</a>
+</div>
 
-<br />
+---
 
-<!-- BADGES ROW -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=devmodreza&label=PROFILE+VIEWS&color=9D00FF&style=for-the-badge&labelColor=050510" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/STATUS-BEGINNER%20%7C%20LEARNING-00F7FF?style=for-the-badge&labelColor=050510" alt="Status: Beginner" />
-  <img src="https://img.shields.io/badge/GOAL-GAME%20DEV%20%26%20MORE-FF00E5?style=for-the-badge&labelColor=050510" alt="Goal" />
-  <img src="https://img.shields.io/badge/LANG-EN%20%7C%20FA-FCEE0A?style=for-the-badge&labelColor=050510" alt="Languages: English and Persian" />
-</p>
+## 🧑‍💻 درباره من
 
-<br />
+- 🔭 در حال کار روی **پروژه‌های متن‌باز** و ساخت ابزارهای مفید
+- 🌱 در حال یادگیری **معماری نرم‌افزار، Cloud و DevOps**
+- 👯 آماده همکاری در **پروژه‌های Full-Stack و Open Source**
+- 💬 درباره **JavaScript، TypeScript، Python، React، Node.js** می‌توانید از من بپرسید
+- 📫 راه ارتباطی: [ایمیل](mailto:your@email.com) | [لینکدین](https://linkedin.com/in/devmodreza)
+- ⚡ نکته جالب: **کد تمیز می‌نویسم، قهوه می‌خورم، و گاهی هم به گربه‌ها کد یاد می‌دهم 🐱**
 
-<img src="assets/divider.png" alt="Neon Divider" width="100%" />
+---
 
-<br />
+## 🛠️ تکنولوژی‌ها و ابزارها
 
-<!-- ABOUT ME SECTION -->
-<img src="assets/title-about.png" alt="About Me" width="420" />
+<div align="center">
 
-<br /><br />
+![Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,fastapi,postgres,mongodb,docker,kubernetes,aws,git,github,vscode,figma&theme=dark&perline=8)
 
-<table>
-  <tr>
-    <td align="center" valign="middle" width="220">
-      <img src="assets/avatar.png" alt="Mohammadreza Avatar" width="180" />
-      <br />
-      <sub><code>UID // devmodreza</code></sub>
-    </td>
-    <td align="left" valign="middle">
+</div>
 
-```bash
-$ cat about_me.sh
+---
 
-NAME="Mohammadreza"
-HANDLE="devmodreza"
-LEVEL="Beginner — still learning, no shortcuts"
-GOAL="[Future Game Developer — open to other fields too]"
+## 📊 آمار گیت‌هاب
 
-CURRENTLY_LEARNING=(
-  "[Topic 1 — e.g., Python fundamentals]"
-  "[Topic 2 — e.g., Unity & C# basics]"
-  "[Topic 3 — e.g., Git & GitHub workflow]"
-)
+<div align="center">
 
-LANGUAGES=("English" "Persian (فارسی)")
-MINDSET="Build small things, break them, learn, repeat."
-```
+| ![Stats](https://github-readme-stats.vercel.app/api?username=devmodreza&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9) | ![Streak](https://streak-stats.demolab.com?user=devmodreza&theme=radical&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA) |
+|---|---|
 
-    </td>
-  </tr>
-</table>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devmodreza&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8)
 
-<br />
+</div>
 
-<!-- SHORT PERSIAN ABOUT ME -->
-<table>
-  <tr>
-    <td dir="rtl" align="right">
-      <b>درباره من 🇮🇷</b><br /><br />
-      سلام! من <b>محمدرضا</b> هستم (<code>devmodreza</code>). تازه‌کارم و هنوز در مسیر یادگیری برنامه‌نویسی قرار دارم و هیچ ادعایی روی حرفه‌ای بودن ندارم. هدف فعلی من حرکت به سمت <b>[توسعه بازی — و آشنایی با حوزه‌های دیگر]</b> است. این پروفایل دفترچه تمرین، آزمایش و ثبت قدم‌های کوچک من در دنیای کدنویسی است.
-    </td>
-  </tr>
-</table>
+---
 
-<br />
+## 🏆 دستاوردها و جام‌ها
 
-<img src="assets/divider.png" alt="Neon Divider" width="100%" />
+<div align="center">
 
-<br />
+![Trophies](https://github-profile-trophy.vercel.app/?username=devmodreza&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8)
 
-<!-- SKILLS & TOOLKIT SECTION -->
-<img src="assets/title-skills.png" alt="Skills and Toolkit" width="420" />
+</div>
 
-<br /><br />
+---
 
-<!-- Edit the ?i= list below to match your exact tools -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,py,git,unity,vscode&theme=dark" alt="My Current Toolkit Icons" />
-</p>
+## 📈 نمودار فعالیت
 
-<br />
+<div align="center">
 
-<table>
-  <thead>
-    <tr>
-      <th align="left">Tool / Language</th>
-      <th align="left">Progress</th>
-      <th align="center">Honest Mastery</th>
-      <th align="left">Current Stage</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>HTML &amp; CSS</b></td>
-      <td><code>█████████░░░░░░░░░░░</code></td>
-      <td align="center"><code>45%</code></td>
-      <td>Layouts, styling, and static pages</td>
-    </tr>
-    <tr>
-      <td><b>Python</b></td>
-      <td><code>████████░░░░░░░░░░░░</code></td>
-      <td align="center"><code>40%</code></td>
-      <td>Syntax, scripts, and core problem-solving</td>
-    </tr>
-    <tr>
-      <td><b>Git &amp; GitHub</b></td>
-      <td><code>██████░░░░░░░░░░░░░░</code></td>
-      <td align="center"><code>30%</code></td>
-      <td>Repos, commits, and basic version control</td>
-    </tr>
-    <tr>
-      <td><b>Unity</b></td>
-      <td><code>███░░░░░░░░░░░░░░░░░</code></td>
-      <td align="center"><code>15%</code></td>
-      <td>Just getting started with scenes &amp; basics</td>
-    </tr>
-    <tr>
-      <td><b>[Add Tool / Remove Row]</b></td>
-      <td><code>██░░░░░░░░░░░░░░░░░░</code></td>
-      <td align="center"><code>[10%]</code></td>
-      <td>[Placeholder — replace with your own]</td>
-    </tr>
-  </tbody>
-</table>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=devmodreza&theme=radical&bg_color=0D1117&color=A78BFA&line=A78BFA&point=FFFFFF&hide_border=true)
 
-<sub><i>Percentages are honest self-estimates based on where I am right now — updated as I grow.</i></sub>
+</div>
 
-<br /><br />
+---
 
-<img src="assets/divider.png" alt="Neon Divider" width="100%" />
+## 🐍 انیمیشن مار روی نمودار مشارکت
 
-<br />
+<div align="center">
 
-<!-- ACTIVE QUESTS SECTION -->
-<img src="assets/title-quests.png" alt="Active Quests" width="420" />
+![Snake animation](https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-contribution-grid-snake-dark.svg)
 
-<br /><br />
+</div>
 
-<table>
-  <thead>
-    <tr>
-      <th align="left">Quest</th>
-      <th align="left">Track</th>
-      <th align="left">Progress</th>
-      <th align="center">Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>[Quest 1 — e.g., Complete Python Basics]</b></td>
-      <td>Core Coding</td>
-      <td><code>████░░░░░░</code> <code>[40%]</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/IN%20PROGRESS-00F7FF?style=flat-square&labelColor=050510" alt="In Progress" /></td>
-    </tr>
-    <tr>
-      <td><b>[Quest 2 — e.g., Build My First Unity Mini-Project]</b></td>
-      <td>Game Dev</td>
-      <td><code>██░░░░░░░░</code> <code>[15%]</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/LEARNING-FF00E5?style=flat-square&labelColor=050510" alt="Learning" /></td>
-    </tr>
-    <tr>
-      <td><b>[Quest 3 — e.g., Publish First Small Public Repo]</b></td>
-      <td>Practice</td>
-      <td><code>█░░░░░░░░░</code> <code>[10%]</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/PLANNING-FCEE0A?style=flat-square&labelColor=050510" alt="Planning" /></td>
-    </tr>
-    <tr>
-      <td><b>[Quest 4 — e.g., Practice Git &amp; Code Consistently]</b></td>
-      <td>Habit</td>
-      <td><code>█████░░░░░</code> <code>[50%]</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/ACTIVE-9D00FF?style=flat-square&labelColor=050510" alt="Active" /></td>
-    </tr>
-  </tbody>
-</table>
+---
 
-<br />
+## 🚀 پروژه‌های شاخص
 
-<img src="assets/divider.png" alt="Neon Divider" width="100%" />
+| پروژه | توضیح | تکنولوژی |
+|---|---|---|
+| [Project 1](https://github.com/devmodreza/project-1) | توضیح کوتاه و جذاب از پروژه | React, Node.js, PostgreSQL |
+| [Project 2](https://github.com/devmodreza/project-2) | توضیح کوتاه و جذاب از پروژه | Python, FastAPI, Docker |
+| [Project 3](https://github.com/devmodreza/project-3) | توضیح کوتاه و جذاب از پروژه | Next.js, TypeScript, Tailwind |
 
-<br />
+---
 
-<!-- GITHUB STATS SECTION -->
-<img src="assets/title-stats.png" alt="GitHub Stats" width="420" />
+## 📫 ارتباط با من
 
-<br /><br />
+<div align="center">
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=devmodreza&show_icons=true&bg_color=050510&title_color=00F7FF&icon_color=FF00E5&text_color=E6E6FA&border_color=9D00FF&ring_color=FCEE0A" alt="devmodreza GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devmodreza&layout=compact&bg_color=050510&title_color=00F7FF&text_color=E6E6FA&border_color=9D00FF" alt="devmodreza Top Languages" />
-</p>
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devmodreza)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/devmodreza)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devmodreza)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=devmodreza&background=050510&border=9D00FF&ring=00F7FF&fire=FF00E5&currStreakLabel=FCEE0A&sideLabels=00F7FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A0A0C0" alt="devmodreza GitHub Streak" />
-</p>
+</div>
 
-<br />
+---
 
-<img src="assets/divider.png" alt="Neon Divider" width="100%" />
+<div align="center">
 
-<br />
+### 👁️ تعداد بازدیدهای پروفایل
 
-<!-- CONTACT SECTION -->
-<img src="assets/title-contact.png" alt="Contact" width="420" />
+![Visitor Count](https://komarev.com/ghpvc/?username=devmodreza&label=Profile%20Views&color=A78BFA&style=for-the-badge)
 
-<br /><br />
+</div>
 
-<p align="center">
-  Open to connecting with fellow learners, sharing ideas, and getting honest feedback.
-</p>
+<!-- ==================== FOOTER ==================== -->
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/devmodreza">
-    <img src="https://img.shields.io/badge/GitHub-devmodreza-9D00FF?style=for-the-badge&logo=github&logoColor=00F7FF&labelColor=050510" alt="GitHub" />
-  </a>
-  <a href="https://t.me/YOUR_TELEGRAM_USERNAME">
-    <img src="https://img.shields.io/badge/Telegram-Message%20Me-00F7FF?style=for-the-badge&logo=telegram&logoColor=00F7FF&labelColor=050510" alt="Telegram" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-FF00E5?style=for-the-badge&logo=linkedin&logoColor=FF00E5&labelColor=050510" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-Send%20Mail-FCEE0A?style=for-the-badge&logo=gmail&logoColor=FCEE0A&labelColor=050510" alt="Email" />
-  </a>
-</p>
-
-<br />
-
-<!-- FOOTER GRAPHIC + WAVE FOOTER -->
-<img src="assets/footer.png" alt="Cyberpunk Footer Graphic" width="100%" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,35:9D00FF,70:FF00E5,100:00F7FF&height=110&section=footer&text=END%20OF%20TRANSMISSION%20%2F%2F%20DEVMODREZA&fontSize=15&fontColor=FCEE0A&fontAlignY=72" alt="Cyberpunk Wave Footer" width="100%" />
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=70)
 
 </div>
