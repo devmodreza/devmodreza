@@ -1,0 +1,39 @@
+name: DEVOS Live World
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate-devos-world.mjs"
+      - ".github/workflows/devos-live-world.yml"
+  schedule:
+    - cron: "41 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout profile
+        uses: actions/checkout@v4
+      - name: Generate live companion and 3D contribution map
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: devmodreza
+        run: node scripts/generate-devos-world.mjs
+      - name: Publish generated visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/devos-pet.svg assets/devos-3d-contributions.svg
+          if git diff --cached --quiet; then
+            echo "No visual changes."
+          else
+            git commit -m "chore: refresh DEVOS live visuals"
+            git push
+          fi
