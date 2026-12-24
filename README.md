@@ -1,75 +1,52 @@
 <div align="center">
 
-<img src="assets/devos-header.svg" width="100%" alt="DEVOS — creative code lab">
+<img src="assets/devos-header.svg" width="100%" alt="THINK DIFFERENT. CODE DIFFERENT. — DEVOS retro computer lab">
 
 <br>
 
-# DEVOS / Mohammadreza
+<img src="assets/devos-dashboard.svg" width="100%" alt="DEVOS retro desktop dashboard with About Me, Tech Stack, Mission Log, Practice Projects, Personal Goals and Activity Signal panels">
 
-**THINK DIFFERENT. BUILD THE UNEXPECTED.**
+<br>
 
-*Aspiring developer · HTML & Python · Curious by default*
+**MOHAMMADREZA · @DEVMODREZA**
 
-[Profile](https://github.com/devmodreza) · [Repositories](https://github.com/devmodreza?tab=repositories)
+*Aspiring developer · HTML & Python · Creative computing*
+
+[<img src="https://img.shields.io/badge/ENTER_THE_LAB-7B61FF?style=for-the-badge&logo=github&logoColor=white">](https://github.com/devmodreza?tab=repositories)
+[<img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=5EF0C2">](https://github.com/devmodreza?tab=repositories)
 
 </div>
 
 ---
 
-### `01 / IDENTITY`
+### `SYSTEM NOTES / 01`
 
-I'm Mohammadreza — learning to turn ideas into working software.
-I like computers, programming, creative experiments, and understanding
-how things work under the hood.
+I'm Mohammadreza. I enjoy computers, programming, creative experiments, and learning how things work under the hood. DEVOS is my personal code lab — a place to explore ideas, practice, and turn curiosity into projects.
 
-DEVOS is my little corner of the internet: a work-in-progress log of
-what I'm learning, building, and exploring. No inflated titles — just
-curiosity, practice, and steady progress.
-
-### `02 / TOOLKIT`
-
-<!-- DEVOS:SKILLS:START -->
-<img src="https://img.shields.io/badge/HTML-Learning-f97316?style=for-the-badge&labelColor=111827">
-<img src="https://img.shields.io/badge/Python-Learning-60a5fa?style=for-the-badge&labelColor=111827">
-<img src="https://img.shields.io/badge/Git%20&%20GitHub-Learning-a78bfa?style=for-the-badge&labelColor=111827">
-<!-- DEVOS:SKILLS:END -->
-
-### `03 / CURRENT QUESTS`
+### `CURRENT QUESTS / 02`
 
 <!-- DEVOS:LEARNING:START -->
-- [ ] Python fundamentals and problem solving
-- [ ] Building small, useful projects
-- [ ] Git, GitHub, and clean development workflows
+- Python fundamentals and problem solving
+- Building small, useful projects
+- Git, GitHub, and clean development workflows
 <!-- DEVOS:LEARNING:END -->
 
-### `04 / BUILD LOG`
+### `BUILD LOG / 03`
 
 <!-- DEVOS:GENERATED:START -->
-<p align="center">
-  <img src="generated/stats.svg" width="100%" alt="Live GitHub overview">
-</p>
-
-<p align="center">
-  <img src="generated/projects.svg" width="100%" alt="Selected public projects">
-</p>
+<!-- Public repositories will be listed here after the profile engine runs. -->
 <!-- DEVOS:GENERATED:END -->
 
-### `05 / NORTH STAR`
+### `TOOLKIT / 04`
 
-<!-- DEVOS:GOALS:START -->
-- Build projects that solve real problems
-- Write clearer code and document what I learn
-- Explore creative programming and open-source
-<!-- DEVOS:GOALS:END -->
+<!-- DEVOS:SKILLS:START -->
+HTML · Python · Git & GitHub
+<!-- DEVOS:SKILLS:END -->
 
 ---
 
 <div align="center">
 
-<img src="assets/devos-avatar.svg" width="64" alt="DEVOS mark">
-
-<br>
-
-<sub>DEVOS · A creative code lab · Built with curiosity, not shortcuts.</sub>
+<sub>DEVOS // A CREATIVE COMPUTER LAB // BUILT WITH CURIOSITY</sub>
 
 </div>
