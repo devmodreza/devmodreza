@@ -51,18 +51,31 @@ and building my programming foundations.
 ### `03 / MISSION_LOG`
 
 <!-- DEVOS:LEARNING:START -->
-- [x] Start learning HTML and Python
-- [ ] Build small programming projects
-- [ ] Improve programming fundamentals
-- [ ] Explore open-source development
+- [ ] Python fundamentals
+- [ ] Building small projects
+- [ ] Git and GitHub workflow
 <!-- DEVOS:LEARNING:END -->
 
 ### `04 / LIVE_SYSTEM_READOUT`
 
 <!-- DEVOS:GENERATED:START -->
+
 <p align="center">
-  <em>DEVOS is waiting for its first system update...</em>
+    <img src="generated/stats.svg"
+         alt="GitHub statistics"
+         width="100%">
 </p>
+
+
+### `05 / EXPERIMENTS`
+
+<p align="center">
+    <img src="generated/projects.svg"
+         alt="Public projects"
+         width="100%">
+</p>
+
+<p align="center"><sub>Data source: <a href="https://github.com/Devmodreza">GitHub</a> · Automatically refreshed</sub></p>
 <!-- DEVOS:GENERATED:END -->
 
 ---
