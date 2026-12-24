@@ -46,11 +46,9 @@ I'm a developer driven by curiosity and the urge to turn ideas into things peopl
 
 ### THE DEVOS SNAKE // EATS THE GRID
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.svg" />
-  <img alt="DEVOS contribution snake animation" src="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.svg" width="100%" />
-</picture>
+<img src="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.gif" alt="DEVOS animated contribution snake" width="100%" />
+
+<sub><a href="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.svg">SVG</a> · <a href="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake-dark.svg">DARK SVG</a> · <a href="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.gif">ANIMATED GIF</a></sub>
 
 <sub>REAL CONTRIBUTIONS · DAILY REGENERATION · POWERED BY GITHUB ACTIONS</sub>
 
