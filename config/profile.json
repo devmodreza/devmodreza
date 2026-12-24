@@ -1,0 +1,46 @@
+{
+  "brand": {
+    "name": "Mohammadreza",
+    "username": "Devmodreza",
+    "headline": "Aspiring Developer | HTML & Python",
+    "tagline": "THINK DIFFERENT. CODE DIFFERENT.",
+    "intro": "Exploring the world of code, learning by experimenting, and turning curiosity into small projects."
+  },
+  "github": {
+    "username": "Devmodreza",
+    "profile_repository": "Devmodreza/devmodreza"
+  },
+  "theme": {
+    "background": "#0b0b12",
+    "panel": "#141421",
+    "text": "#f3f0ff",
+    "muted": "#aaa5c2",
+    "purple": "#a78bfa",
+    "green": "#65e6a5",
+    "blue": "#60a5fa",
+    "orange": "#fb923c"
+  },
+  "skills": [
+    "HTML",
+    "Python",
+    "Git"
+  ],
+  "currently_learning": [
+    "Python fundamentals",
+    "Building small projects",
+    "Git and GitHub workflow"
+  ],
+  "goals": [
+    "Build and document small projects",
+    "Strengthen programming fundamentals",
+    "Explore open-source collaboration"
+  ],
+  "projects": {
+    "auto_discover": true,
+    "max_items": 4,
+    "manual_repositories": [],
+    "exclude_repositories": [
+      "Devmodreza/devmodreza"
+    ]
+  }
+}
