@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none">
+<defs>
+ <linearGradient id="bg" x1="70" y1="20" x2="1120" y2="410" gradientUnits="userSpaceOnUse"><stop stop-color="#070B18"/><stop offset=".55" stop-color="#11102A"/><stop offset="1" stop-color="#061827"/></linearGradient>
+ <linearGradient id="line" x1="120" y1="90" x2="1080" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#A78BFA"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+ <linearGradient id="word" x1="340" y1="130" x2="860" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#F8FAFC"/><stop offset=".55" stop-color="#C4B5FD"/><stop offset="1" stop-color="#67E8F9"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" stroke="#94A3B8" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="420" rx="26" fill="url(#bg)"/><rect width="1200" height="420" rx="26" fill="url(#grid)"/>
+<circle cx="180" cy="90" r="130" fill="#7C3AED" opacity=".12"/><circle cx="1030" cy="330" r="190" fill="#0891B2" opacity=".12"/>
+<g stroke="url(#line)" stroke-opacity=".55" fill="none">
+ <path d="M40 315H210L260 265H365"/><path d="M835 95H960L1000 135H1160"/><path d="M70 115H180L220 155H275"/><path d="M920 300H1040L1080 260H1170"/>
+ <path d="M600 40V78M600 342V385" stroke-dasharray="4 8"/>
+</g>
+<g fill="#67E8F9" filter="url(#glow)"><circle cx="210" cy="315" r="4"/><circle cx="960" cy="95" r="4"/><circle cx="180" cy="115" r="4"/><circle cx="1040" cy="300" r="4"/></g>
+<g transform="translate(480 55)" stroke="url(#line)" stroke-width="1.5" opacity=".8"><path d="M120 0 240 70 240 210 120 280 0 210 0 70Z"/><path d="m120 28 94 54v108l-94 54-94-54V82Z"/><path d="m120 0v70m120 0-60 35m-180-35 60 35m60 175v-70m120 0-60-35m-180 35 60-35"/></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+ <text x="600" y="185" fill="url(#word)" font-size="88" font-weight="800" letter-spacing="12" filter="url(#glow)">DEVOS</text>
+ <text x="600" y="225" fill="#C4B5FD" font-size="17" letter-spacing="8">THE DIGITAL MIND</text>
+ <text x="600" y="282" fill="#CBD5E1" font-size="13" letter-spacing="4">CODE  /  CREATE  /  EXPLORE</text>
+</g>
+<g font-family="monospace" font-size="10" fill="#94A3B8" opacity=".8"><text x="55" y="45">SYS.ID // 001</text><text x="1030" y="45">CREATIVE ENGINEERING</text><text x="55" y="390">STATUS: BUILDING</text><text x="1045" y="390">EST. BY CURIOSITY</text></g>
+<rect x="1" y="1" width="1198" height="418" rx="25" stroke="url(#line)" stroke-opacity=".45"/>
+</svg>
