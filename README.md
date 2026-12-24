@@ -5,44 +5,44 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-devmodreza-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devmodreza)
-[![Profile](https://img.shields.io/badge/IDENTITY-DEVOS-7C3AED?style=for-the-badge)](https://github.com/devmodreza)
+<img src="assets/devos-core.svg" alt="DEVOS digital core" width="100%"/>
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-DEVMODREZA-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devmodreza)
+[![Identity](https://img.shields.io/badge/IDENTITY-DEVOS-7C3AED?style=for-the-badge)](https://github.com/devmodreza)
 [![Focus](https://img.shields.io/badge/FOCUS-CODE%20%2F%20CREATE%20%2F%20EXPLORE-06B6D4?style=for-the-badge)](https://github.com/devmodreza)
 
-### I BUILD DIGITAL EXPERIENCES.
-*Code is the material. Imagination is the architecture.*
+# I BUILD DIGITAL EXPERIENCES.
+### *Code is the material. Imagination is the architecture.*
 
-[ EXPLORE THE SYSTEM ](#-inside-the-system) · [ SELECTED WORK ](#-selected-work) · [ CONNECT ](#-connect)
+[ SYSTEM CORE ](#-system-core) · [ TERMINAL ](#-live-terminal) · [ TOOLBOX ](#-toolbox) · [ PROJECTS ](#-selected-work) · [ CONNECT ](#-connect)
 
 </div>
 
 ---
 
-## ◈ INSIDE THE SYSTEM
+## ◈ SYSTEM CORE
 
-<img align="right" width="38%" src="assets/devos-dashboard.svg" alt="DEVOS system dashboard"/>
-
-```text
-┌──────────────────────────────────────────────┐
-│  DEVOS_KERNEL                         ONLINE │
-├──────────────────────────────────────────────┤
-│                                              │
-│   MINDSET       BUILD / BREAK / REBUILD      │
-│   INTERESTS     SOFTWARE · SYSTEMS · DESIGN  │
-│   APPROACH      CURIOUS BY DEFAULT           │
-│   PRINCIPLE     MAKE IT MEAN SOMETHING       │
-│                                              │
-└──────────────────────────────────────────────┘
-```
+<img src="assets/devos-dashboard.svg" alt="DEVOS control center dashboard" width="100%"/>
 
 I'm a developer driven by curiosity and the urge to turn ideas into things people can use. I enjoy exploring how software works, shaping clean interfaces, and learning by building.
 
-- `01` — **Engineering:** writing, testing, and improving code.
-- `02` — **Exploration:** understanding systems and how their parts connect.
-- `03` — **Design:** making digital experiences feel intentional.
-- `04` — **Growth:** staying curious, experimenting, and iterating.
+| MODULE | PRINCIPLE |
+|:--|:--|
+| **MINDSET** | Build · Break · Rebuild |
+| **INTERESTS** | Software · Systems · Creative Technology |
+| **APPROACH** | Curious by default |
+| **DIRECTIVE** | Make it meaningful |
 
-<br clear="right"/>
+- **Engineering** — writing, testing, and improving code.
+- **Exploration** — understanding systems and how their parts connect.
+- **Design** — making digital experiences feel intentional.
+- **Growth** — experimenting, learning, and iterating.
+
+## ◈ LIVE TERMINAL
+
+<img src="assets/devos-terminal.svg" alt="DEVOS terminal session" width="100%"/>
 
 ## ◈ TOOLBOX
 
@@ -52,17 +52,17 @@ I'm a developer driven by curiosity and the urge to turn ideas into things peopl
 
 </div>
 
-*The toolbox evolves as the work evolves. This list reflects areas I explore—not a claim of mastery.*
+*The toolbox evolves as the work evolves. These are technologies I explore—not a claim of mastery.*
 
 ## ◈ SELECTED WORK
 
 <div align="center">
 
-| PROJECT | WHAT IT IS |
-|:--|:--|
-| **DEVOS** | My evolving developer identity and profile experience |
-| **Experiments** | Small builds, prototypes, and ideas in progress |
-| **Open Source** | Learning in public and contributing where I can |
+| PROJECT | STATUS | DESCRIPTION |
+|:--|:--:|:--|
+| **DEVOS** | ACTIVE | My evolving developer identity and profile experience |
+| **Experiments** | EVOLVING | Small builds, prototypes, and ideas in progress |
+| **Open Source** | EXPLORING | Learning in public and contributing where I can |
 
 </div>
 
@@ -72,9 +72,9 @@ I'm a developer driven by curiosity and the urge to turn ideas into things peopl
 
 <div align="center">
 
-**LEARN → EXPERIMENT → BUILD → REFINE**
+### LEARN → EXPERIMENT → BUILD → REFINE
 
-I believe the best way forward is to stay curious, build consistently, and make each iteration better than the last.
+*Stay curious. Build consistently. Make every iteration better.*
 
 </div>
 
