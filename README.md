@@ -40,6 +40,22 @@ I'm a developer driven by curiosity and the urge to turn ideas into things peopl
 - **Design** — making digital experiences feel intentional.
 - **Growth** — experimenting, learning, and iterating.
 
+## ◈ THE LIVING CORE
+
+<div align="center">
+
+<img src="assets/devos-pet.svg" alt="Animated DEVOS digital companion reacting to GitHub activity" width="100%"/>
+
+<sub>A LITTLE DIGITAL ENTITY · MOOD AND LEVEL FROM REAL CONTRIBUTIONS</sub>
+
+<br/><br/>
+
+<img src="assets/devos-3d-contributions.svg" alt="Three-dimensional isometric map of GitHub contributions over the last year" width="100%"/>
+
+<sub>THE CONTRIBUTION TERRAIN · ISOMETRIC ACTIVITY MAP</sub>
+
+</div>
+
 ## ◈ CONTRIBUTION HUNT
 
 <div align="center">
