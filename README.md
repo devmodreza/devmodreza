@@ -1,125 +1,133 @@
-<!-- DEVOS // THE DIGITAL MIND -->
 <div align="center">
 
-<img src="assets/devos-world.svg" alt="DEVOS — The Digital Mind" width="100%"/>
+<img src="assets/devos-banner.svg" width="100%" alt="DEVOS — Dream, Code, Create"/>
 
 <br/>
 
-<img src="assets/devos-core.svg" alt="DEVOS digital core" width="100%"/>
+**MOHAMMAD REZA · DEVMODREZA**
 
-<br/>
+*Full-Stack Developer · Open-Source Enthusiast · Tech Explorer*
 
-[![GitHub](https://img.shields.io/badge/GITHUB-DEVMODREZA-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devmodreza)
-[![Identity](https://img.shields.io/badge/IDENTITY-DEVOS-7C3AED?style=for-the-badge)](https://github.com/devmodreza)
-[![Focus](https://img.shields.io/badge/FOCUS-CODE%20%2F%20CREATE%20%2F%20EXPLORE-06B6D4?style=for-the-badge)](https://github.com/devmodreza)
+[![GitHub followers](https://img.shields.io/github/followers/devmodreza?label=FOLLOWERS&style=for-the-badge&color=111827&labelColor=090d1b&logo=github)](https://github.com/devmodreza?tab=followers)
+[![Public repos](https://img.shields.io/badge/PUBLIC%20REPOS-LIVE%20ON%20GITHUB-111827?style=for-the-badge&logo=github)](https://github.com/devmodreza?tab=repositories)
+[![Profile](https://img.shields.io/badge/PROFILE-DEVOS-7c3aed?style=for-the-badge)](https://github.com/devmodreza)
 
-# I BUILD DIGITAL EXPERIENCES.
-### *Code is the material. Imagination is the architecture.*
-
-[ SYSTEM CORE ](#-system-core) · [ TERMINAL ](#-live-terminal) · [ TOOLBOX ](#-toolbox) · [ PROJECTS ](#-selected-work) · [ CONNECT ](#-connect)
+[OVERVIEW](#-identity)　·　[ACTIVITY](#-activity-grid)　·　[PROJECTS](#-featured-work)　·　[ARSENAL](#-tech-arsenal)　·　[CONTACT](#-connect)
 
 </div>
 
 ---
 
-## ◈ SYSTEM CORE
+<table>
+<tr>
+<td width="34%" valign="top">
 
-<img src="assets/devos-dashboard.svg" alt="DEVOS control center dashboard" width="100%"/>
+<img src="assets/devos-avatar.svg" width="100%" alt="DEVOS illustrated avatar"/>
 
-I'm a developer driven by curiosity and the urge to turn ideas into things people can use. I enjoy exploring how software works, shaping clean interfaces, and learning by building.
+### ◈ IDENTITY
 
-| MODULE | PRINCIPLE |
-|:--|:--|
-| **MINDSET** | Build · Break · Rebuild |
-| **INTERESTS** | Software · Systems · Creative Technology |
-| **APPROACH** | Curious by default |
-| **DIRECTIVE** | Make it meaningful |
+**The mind behind DEVOS.**
 
-- **Engineering** — writing, testing, and improving code.
-- **Exploration** — understanding systems and how their parts connect.
-- **Design** — making digital experiences feel intentional.
-- **Growth** — experimenting, learning, and iterating.
+I enjoy building digital things, exploring technology, and turning curious ideas into practical experiments.
 
-## ◈ THE LIVING CORE
+**BASE**  
+Germany 🇩🇪
+
+**FOCUS**  
+Software · Systems · Creative Technology
+
+**MINDSET**  
+Learn fast. Build boldly. Improve always.
+
+</td>
+<td width="66%" valign="top">
+
+## ◈ SYSTEM ONLINE
+
+<img src="assets/devos-pet.svg" width="100%" alt="Animated DEVOS digital companion"/>
 
 <div align="center">
 
-<img src="assets/devos-pet.svg" alt="Animated DEVOS digital companion reacting to repository activity" width="100%"/>
-
-<sub>A LITTLE DIGITAL ENTITY · MOOD AND LEVEL FROM REPOSITORY ACTIVITY</sub>
-
-<br/><br/>
-
-<img src="assets/devos-3d-contributions.svg" alt="Three-dimensional isometric map of GitHub repository contributions" width="100%"/>
-
-<sub>THE CONTRIBUTION TERRAIN · ISOMETRIC ACTIVITY MAP</sub>
+**DREAM BIGGER · THINK DEEPER · BUILD BETTER**
 
 </div>
 
-## ◈ CONTRIBUTION HUNT
+| DIRECTIVE | MODE |
+|:--|:--|
+| Engineering | Build & refine |
+| Exploration | Learn systems |
+| Creativity | Shape experiences |
+| Evolution | Iterate with intent |
+
+</td>
+</tr>
+</table>
+
+## ◈ ACTIVITY GRID
 
 <div align="center">
 
-### THE DEVOS SNAKE // EATS THE GRID
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=devmodreza&bg_color=080d1a&color=67e8f9&line=8b5cf6&point=22d3ee&area=true&hide_border=true&custom_title=DEVOS%20%2F%2F%20PUBLIC%20CONTRIBUTION%20SIGNAL" width="100%" alt="Public GitHub contribution activity graph"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.svg" />
-  <img alt="DEVOS animated contribution snake" src="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.svg" width="100%" />
-</picture>
+<img src="assets/devos-3d-contributions.svg" width="100%" alt="Isometric commit terrain generated from this repository's git history"/>
 
-<sub>ANIMATED SVG · AUTO-UPDATED BY GITHUB ACTIONS</sub>
+<sub>3D TERRAIN = THIS PROFILE REPOSITORY'S COMMIT HISTORY, NOT ACCOUNT-WIDE CONTRIBUTIONS.</sub>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+
+<sub>THE CONTRIBUTION HUNT · AUTOMATICALLY GENERATED</sub>
+
+</div>
+
+## ◈ FEATURED WORK
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/devmodreza/devmodreza">⬡ DEVOS / PROFILE CORE</a>
+
+The evolving home of my developer identity: visual systems, automated artwork, and profile experiments.
+
+[OPEN REPOSITORY →](https://github.com/devmodreza/devmodreza)
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/devmodreza?tab=repositories">⌘ MORE BUILDS</a>
+
+Explore my public repositories for experiments, tools, prototypes, and projects as they become ready to share.
+
+[EXPLORE REPOSITORIES →](https://github.com/devmodreza?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+## ◈ TECH ARSENAL
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js,python,linux&theme=dark" alt="Technologies and tools"/>
+
+<sub>TOOLS AND TECHNOLOGIES I EXPLORE · SKILLS GROW THROUGH BUILDING</sub>
 
 </div>
 
 ## ◈ LIVE TERMINAL
 
-<img src="assets/devos-terminal.svg" alt="DEVOS terminal session" width="100%"/>
-
-## ◈ TOOLBOX
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js,python,linux&theme=dark" alt="Development tools and technologies"/>
-
-</div>
-
-*The toolbox evolves as the work evolves. These are technologies I explore—not a claim of mastery.*
-
-## ◈ SELECTED WORK
-
-<div align="center">
-
-| PROJECT | STATUS | DESCRIPTION |
-|:--|:--:|:--|
-| **DEVOS** | ACTIVE | My evolving developer identity and profile experience |
-| **Experiments** | EVOLVING | Small builds, prototypes, and ideas in progress |
-| **Open Source** | EXPLORING | Learning in public and contributing where I can |
-
-</div>
-
-> More work will appear here as it becomes ready to share. No filler, no inflated numbers—just things built with intention.
-
-## ◈ CURRENT TRANSMISSION
-
-<div align="center">
-
-### LEARN → EXPERIMENT → BUILD → REFINE
-
-*Stay curious. Build consistently. Make every iteration better.*
-
-</div>
+<img src="assets/devos-terminal.svg" width="100%" alt="DEVOS terminal"/>
 
 ## ◈ CONNECT
 
 <div align="center">
 
-<a href="https://github.com/devmodreza">
-  <img src="https://img.shields.io/badge/OPEN%20A%20CONVERSATION-Visit%20GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="Visit GitHub"/>
-</a>
+[![GitHub](https://img.shields.io/badge/ENTER%20THE%20DEVOS%20NETWORK-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devmodreza)
 
-<br/><br/>
+**Dream · Code · Create · Innovate**
 
-<sub>DEVOS · THE DIGITAL MIND · BUILT WITH CURIOSITY</sub>
+<sub>DEVOS // THE DIGITAL MIND · BUILT WITH CURIOSITY</sub>
 
 </div>
