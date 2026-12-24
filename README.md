@@ -29,13 +29,17 @@ curiosity, practice, and steady progress.
 ### `02 / TOOLKIT`
 
 <!-- DEVOS:SKILLS:START -->
-<!-- generated from config/profile.json -->
+<img src="https://img.shields.io/badge/HTML-Learning-f97316?style=for-the-badge&labelColor=111827">
+<img src="https://img.shields.io/badge/Python-Learning-60a5fa?style=for-the-badge&labelColor=111827">
+<img src="https://img.shields.io/badge/Git%20&%20GitHub-Learning-a78bfa?style=for-the-badge&labelColor=111827">
 <!-- DEVOS:SKILLS:END -->
 
 ### `03 / CURRENT QUESTS`
 
 <!-- DEVOS:LEARNING:START -->
-<!-- generated from config/profile.json -->
+- [ ] Python fundamentals and problem solving
+- [ ] Building small, useful projects
+- [ ] Git, GitHub, and clean development workflows
 <!-- DEVOS:LEARNING:END -->
 
 ### `04 / BUILD LOG`
@@ -53,7 +57,9 @@ curiosity, practice, and steady progress.
 ### `05 / NORTH STAR`
 
 <!-- DEVOS:GOALS:START -->
-<!-- generated from config/profile.json -->
+- Build projects that solve real problems
+- Write clearer code and document what I learn
+- Explore creative programming and open-source
 <!-- DEVOS:GOALS:END -->
 
 ---
