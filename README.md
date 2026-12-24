@@ -40,6 +40,22 @@ I'm a developer driven by curiosity and the urge to turn ideas into things peopl
 - **Design** — making digital experiences feel intentional.
 - **Growth** — experimenting, learning, and iterating.
 
+## ◈ CONTRIBUTION HUNT
+
+<div align="center">
+
+### THE DEVOS SNAKE // EATS THE GRID
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.svg" />
+  <img alt="DEVOS contribution snake animation" src="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.svg" width="100%" />
+</picture>
+
+<sub>REAL CONTRIBUTIONS · DAILY REGENERATION · POWERED BY GITHUB ACTIONS</sub>
+
+</div>
+
 ## ◈ LIVE TERMINAL
 
 <img src="assets/devos-terminal.svg" alt="DEVOS terminal session" width="100%"/>
