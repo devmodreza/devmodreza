@@ -21,6 +21,8 @@ jobs:
     steps:
       - name: Checkout profile
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Generate live companion and 3D contribution map
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
