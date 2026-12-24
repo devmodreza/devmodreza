@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#030817"/><stop offset=".48" stop-color="#10123a"/><stop offset="1" stop-color="#030d20"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a855f7"/><stop offset=".48" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+ <radialGradient id="planet"><stop stop-color="#1d4ed8" stop-opacity=".55"/><stop offset="1" stop-color="#312e81" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#38bdf8" stroke-opacity=".09" fill="none"/></pattern>
+</defs>
+<rect width="1400" height="420" rx="22" fill="url(#bg)"/><rect width="1400" height="420" rx="22" fill="url(#grid)"/>
+<circle cx="690" cy="170" r="290" fill="url(#planet)"/>
+<!-- distant skyline -->
+<g fill="#07152e" stroke="#164e8a" stroke-opacity=".65">
+ <path d="M0 300V230h35v-45h22v72h28v-95h24v-34h18v129h35v-62h28v-88h25v-34h17v122h28v-65h24v-42h24v150h36v-94h22v-40h25v133h42v-62h25v-120h18v-37h20v219h40v-82h30v-90h23v172H0Z"/>
+ <path d="M980 300V205h28v-60h18v-35h18v95h22v-75h23v-60h20v-30h17v165h26v-82h24v-60h18v-28h18v170h35v-94h24v-50h22v144h26v-82h22v-55h24v137h36v-65h25v-92h20v157h34v-110h24v-43h22v153H980Z"/>
+</g>
+<g stroke="#22d3ee" stroke-opacity=".45" fill="none"><path d="M0 305H1400M80 270h124m-95-28h70m970 10h120m-90-35h70"/><path d="M106 150v-32m220 70v-44m830 12v-44m120 72v-60" stroke-dasharray="3 7"/></g>
+<!-- left hacker workstation silhouette -->
+<g transform="translate(75 78)">
+ <path d="M25 214h330l-18 17H10Z" fill="#050b1a" stroke="#2563eb" stroke-width="2"/>
+ <path d="M55 203V90q0-12 12-12h110q12 0 12 12v113Z" fill="#07152b" stroke="#22d3ee" stroke-width="3"/>
+ <rect x="68" y="91" width="108" height="98" rx="4" fill="#0b1b38" stroke="#6366f1"/>
+ <g stroke="#22d3ee" stroke-width="2" opacity=".8"><path d="M80 112h80M80 126h52m-52 14h72m-72 14h42m-42 14h68"/></g>
+ <path d="M200 205V65q0-12 12-12h105q12 0 12 12v140Z" fill="#07152b" stroke="#8b5cf6" stroke-width="3"/>
+ <rect x="213" y="67" width="92" height="122" rx="4" fill="#0b1b38" stroke="#22d3ee"/>
+ <g stroke="#a78bfa" stroke-width="2"><path d="M225 90h65m-65 13h45m-45 13h58m-58 13h34m-34 13h60m-60 13h42"/></g>
+ <path d="M126 202q-12-47 8-77 12-19 31-20 21 1 32 22 17 33 8 75l-19 17h-45Z" fill="#030817" stroke="#1d4ed8" stroke-width="2"/>
+ <path d="M142 111q4-32 31-35 27 3 30 35l-11 20h-42Z" fill="#020617" stroke="#6366f1" stroke-width="2"/>
+ <path d="M139 135h58" stroke="#22d3ee" stroke-width="4" opacity=".65"/>
+ <text x="15" y="260" fill="#67e8f9" font-family="monospace" font-size="12" letter-spacing="3">DEV LAB / 01</text>
+</g>
+<!-- central logo -->
+<g text-anchor="middle" filter="url(#glow)">
+ <path d="M500 130q200-125 400 0M520 260q180 110 360 0" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".65"/>
+ <text x="700" y="195" fill="#f8fafc" font-family="Arial,sans-serif" font-size="100" font-weight="900" letter-spacing="14">DEVOS</text>
+ <text x="700" y="239" fill="#67e8f9" font-family="Arial,sans-serif" font-size="21" letter-spacing="8">THE DIGITAL MIND</text>
+ <text x="700" y="282" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">DREAM  •  CODE  •  CREATE</text>
+</g>
+<!-- robot cat on right -->
+<g transform="translate(1150 178)" filter="url(#glow)">
+ <ellipse cx="0" cy="104" rx="105" ry="15" fill="#22d3ee" opacity=".18"/>
+ <path d="M-68-10-88-85q-3-12 9-6l52 34q27-13 54 0l50-34q12-6 10 7L68-10q22 28 12 70-12 51-80 51T-80 60q-10-42 12-70Z" fill="#0b1730" stroke="url(#neon)" stroke-width="5"/>
+ <path d="M-56-34-72-71l34 22m82 15 16-37-34 22" fill="#172554" stroke="#22d3ee" stroke-width="3"/>
+ <ellipse cx="-31" cy="24" rx="12" ry="18" fill="#22d3ee"/><ellipse cx="31" cy="24" rx="12" ry="18" fill="#22d3ee"/>
+ <path d="M-10 55q10 10 20 0" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"/>
+ <path d="M70 46q55-20 58 22-4 23-25 16" fill="none" stroke="#8b5cf6" stroke-width="8" stroke-linecap="round"/>
+ <circle cx="78" cy="-14" r="8" fill="#22d3ee"/><path d="M-84 5h-20m188 0h20" stroke="#67e8f9" stroke-width="5"/>
+</g>
+<g fill="#67e8f9"><circle cx="470" cy="80" r="3"/><circle cx="930" cy="90" r="3"/><circle cx="1030" cy="330" r="3"/><circle cx="430" cy="340" r="3"/></g>
+<rect x="1" y="1" width="1398" height="418" rx="21" stroke="url(#neon)" stroke-opacity=".65" stroke-width="2"/>
+</svg>
