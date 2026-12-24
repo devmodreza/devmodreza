@@ -1,62 +1,49 @@
-name: DEVOS Profile Automation
+name: DEVOS Profile Engine
 
 on:
   workflow_dispatch:
-
   schedule:
     - cron: "17 3 * * *"
-
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
       - "config/**"
       - "scripts/**"
       - "README.md"
-      - "assets/**"
       - ".github/workflows/**"
 
 permissions:
   contents: write
 
 concurrency:
-  group: devos-profile
+  group: devos-profile-engine
   cancel-in-progress: true
 
 jobs:
-  update-profile:
-
+  refresh:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-
     steps:
-
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Setup Python
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Run DEVOS generator
+      - name: Validate Python
+        run: python -m compileall -q scripts
+      - name: Generate DEVOS profile
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_profile.py
+      - name: Commit generated profile
         run: |
-          python scripts/generate_profile.py
-
-      - name: Commit generated files
-        run: |
-
           git config user.name "github-actions[bot]"
-
-          git config user.email \
-            "41898282+github-actions[bot]@users.noreply.github.com"
-
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md generated/
-
           if git diff --cached --quiet; then
-            echo "No changes detected."
+            echo "No generated changes."
           else
-            git commit -m "chore: update DEVOS profile"
+            git commit -m "chore(devos): refresh profile [skip ci]"
             git push
           fi

@@ -1,46 +1,48 @@
 {
   "brand": {
     "name": "Mohammadreza",
-    "username": "Devmodreza",
-    "headline": "Aspiring Developer | HTML & Python",
-    "tagline": "THINK DIFFERENT. CODE DIFFERENT.",
-    "intro": "Exploring the world of code, learning by experimenting, and turning curiosity into small projects."
+    "username": "devmodreza",
+    "headline": "Aspiring Developer · HTML & Python",
+    "tagline": "THINK DIFFERENT. BUILD THE UNEXPECTED.",
+    "intro": "A creative code lab for learning, experiments, and small projects."
   },
   "github": {
-    "username": "Devmodreza",
-    "profile_repository": "Devmodreza/devmodreza"
+    "username": "devmodreza",
+    "profile_repository": "devmodreza/devmodreza"
   },
   "theme": {
-    "background": "#0b0b12",
-    "panel": "#141421",
-    "text": "#f3f0ff",
-    "muted": "#aaa5c2",
+    "background": "#080b12",
+    "panel": "#111827",
+    "panel_alt": "#151d2b",
+    "text": "#eef2ff",
+    "muted": "#9aa8bd",
     "purple": "#a78bfa",
-    "green": "#65e6a5",
+    "green": "#5eead4",
     "blue": "#60a5fa",
-    "orange": "#fb923c"
+    "pink": "#f0abfc",
+    "line": "#283449"
   },
   "skills": [
-    "HTML",
-    "Python",
-    "Git"
+    {"name": "HTML", "level": "Learning", "color": "#f97316"},
+    {"name": "Python", "level": "Learning", "color": "#60a5fa"},
+    {"name": "Git & GitHub", "level": "Learning", "color": "#a78bfa"}
   ],
   "currently_learning": [
-    "Python fundamentals",
-    "Building small projects",
-    "Git and GitHub workflow"
+    "Python fundamentals and problem solving",
+    "Building small, useful projects",
+    "Git, GitHub, and clean development workflows"
   ],
   "goals": [
-    "Build and document small projects",
-    "Strengthen programming fundamentals",
-    "Explore open-source collaboration"
+    "Build projects that solve real problems",
+    "Write clearer code and document what I learn",
+    "Explore creative programming and open-source"
   ],
   "projects": {
     "auto_discover": true,
     "max_items": 4,
     "manual_repositories": [],
-    "exclude_repositories": [
-      "Devmodreza/devmodreza"
-    ]
+    "exclude_repositories": ["devmodreza/devmodreza"],
+    "include_forks": false,
+    "include_archived": false
   }
 }
