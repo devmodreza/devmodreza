@@ -25,6 +25,7 @@ jobs:
           outputs: |
             dist/github-snake.svg?palette=github
             dist/github-snake-dark.svg?palette=github-dark&color_snake=%2322D3EE&color_dots=%230B1220,%230E7490,%2306B6D4,%238B5CF6,%23C4B5FD
+            dist/github-snake.gif?color_snake=%2322D3EE&color_dots=%230B1220,%230E7490,%2306B6D4,%238B5CF6,%23C4B5FD&color_background=%230B1020
 
       - name: Publish animations to output branch
         uses: crazy-max/ghaction-github-pages@v4
