@@ -44,13 +44,13 @@ I'm a developer driven by curiosity and the urge to turn ideas into things peopl
 
 <div align="center">
 
-<img src="assets/devos-pet.svg" alt="Animated DEVOS digital companion reacting to GitHub activity" width="100%"/>
+<img src="assets/devos-pet.svg" alt="Animated DEVOS digital companion reacting to repository activity" width="100%"/>
 
-<sub>A LITTLE DIGITAL ENTITY · MOOD AND LEVEL FROM REAL CONTRIBUTIONS</sub>
+<sub>A LITTLE DIGITAL ENTITY · MOOD AND LEVEL FROM REPOSITORY ACTIVITY</sub>
 
 <br/><br/>
 
-<img src="assets/devos-3d-contributions.svg" alt="Three-dimensional isometric map of GitHub contributions over the last year" width="100%"/>
+<img src="assets/devos-3d-contributions.svg" alt="Three-dimensional isometric map of GitHub repository contributions" width="100%"/>
 
 <sub>THE CONTRIBUTION TERRAIN · ISOMETRIC ACTIVITY MAP</sub>
 
@@ -68,9 +68,7 @@ I'm a developer driven by curiosity and the urge to turn ideas into things peopl
   <img alt="DEVOS animated contribution snake" src="https://raw.githubusercontent.com/devmodreza/devmodreza/output/github-snake.svg" width="100%" />
 </picture>
 
-<sub>ANIMATED SVG · AUTO-UPDATED DAILY · DARK/LIGHT THEMES</sub>
-
-<sub>REAL CONTRIBUTIONS · DAILY REGENERATION · POWERED BY GITHUB ACTIONS</sub>
+<sub>ANIMATED SVG · AUTO-UPDATED BY GITHUB ACTIONS</sub>
 
 </div>
 
